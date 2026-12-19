@@ -135,6 +135,8 @@ function handleKeyDown(event) {
             viModeBuffer *= 10;
             viModeBuffer += parseInt(event.key);
             return;
+        } else if (event.key === "s") {
+            save();
         } else if (event.key === "j") {
             scroll(Math.max(1, viModeBuffer));
         } else if (event.key === "k") {
