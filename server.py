@@ -1,6 +1,6 @@
 from http.server import SimpleHTTPRequestHandler, HTTPServer
 
-host_name = "0.0.0.0"
+host_name = "127.0.0.1"
 server_port = 8080
 
 class Server(SimpleHTTPRequestHandler):

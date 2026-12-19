@@ -14,7 +14,7 @@ function encode(txt) {
 }
 
 let page = window.location.search.replace("?", "");
-if (!page) page = "s00";
+if (!page) page = "statistics";
 
 function load() {
 	return fetch(`${window.location.href.replace(/\?.*/, '')}/pages/${page}.tex`, {
@@ -47,7 +47,7 @@ function autoSave() {
 		.catch(r => console.log(r));
 }
 
-load().then(autoSave);
+load(); //.then(autoSave);
 
 function appendNewSpan() {
     let i = document.getElementsByTagName("span").length;
