@@ -18,6 +18,12 @@ Note that the Caret in Vi Mode is simulated through text selection, so it will t
 | j | VIM | Scroll down |
 | k | VIM | Scroll up |
 | l | VIM | Scroll right |
+| gg | VIM | Go to top |
+| ge | VIM | Go to bottom |
+| gh | VIM | Move to line start |
+| gl | VIM | Move to line end |
+| Ctrl+u | VIM | Scroll up 8 lines |
+| Ctrl+d | VIM | Scroll down 8 lines |
 | b | VIM | Move to word start |
 | e | VIM | Move to word end |
 | P | VIM | Move to sentence start |

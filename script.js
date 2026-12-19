@@ -92,6 +92,7 @@ document.body.onkeyup = handleKeyUp;
 
 let viMode = false;
 let viModeBuffer = 0;
+let viModeKeyBuffer = "";
 let viSelectMode = false;
 let viClipboard = "";
 const bracketPairs = {
@@ -117,6 +118,7 @@ function handleKeyDown(event) {
         event.preventDefault();
         return false;
     } else if (event.key === 'Escape' || (event.ctrlKey && event.key === '[') || (!event.ctrlKey && event.key === 'Tab')) {
+        viModeKeyBuffer = "";
         viSelectMode = false;
         if (!viMode) {
             viMode = true;
@@ -131,12 +133,31 @@ function handleKeyDown(event) {
         return false;
     } else if (viMode) {
         if (event.key == "I" || event.key == "J") return;
-        if (event.key >= "0" && event.key <= "9") {
+        if (viModeKeyBuffer === "g") {
+            viModeKeyBuffer = "";
+            if (event.key === "g") {
+                scroll(-cursor);
+            } else if (event.key === "e") {
+                scroll(lines.length - cursor - 1);
+            } else if (event.key === "h") {
+                viModeNavigation({ key: "P" });
+            } else if (event.key === "l") {
+                viModeNavigation({ key: "N" });
+            }
+        } else if (event.key >= "0" && event.key <= "9") {
             viModeBuffer *= 10;
             viModeBuffer += parseInt(event.key);
             return;
+        } else if (event.ctrlKey && event.key.toLowerCase() === "u") {
+            scroll(-8);
+        } else if (event.ctrlKey && event.key.toLowerCase() === "d") {
+            scroll(8);
         } else if (event.key === "s") {
             save();
+        } else if (event.key === "g") {
+            viModeKeyBuffer = "g";
+            event.preventDefault();
+            return false;
         } else if (event.key === "j") {
             scroll(Math.max(1, viModeBuffer));
         } else if (event.key === "k") {
