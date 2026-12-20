@@ -4,7 +4,6 @@ body {
     padding-bottom: 50vh;
     background-image: url('bg.png');
     background-attachment: fixed; /* Keeps image steady while scrolling */
-    color: white;
 }
 
 * {
@@ -15,7 +14,7 @@ body {
 
 span {
     font-family: 'JetBrains Mono', monospace;
-    color: #87CEFA;
+    color: skyblue;
 }
 
 span.span-output,
@@ -32,10 +31,11 @@ span.span-output:before {
 }
 
 mjx-container {
-    color: #7FFFD4;
+    color: mistyrose;
 }
 
 p {
+    color: floralwhite;
     margin: 0px;
     padding: 15px;
     border: 1px solid gray;
