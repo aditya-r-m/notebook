@@ -1,0 +1,12 @@
+hl|tc|Special Relativity
+Assuming 2D spacetime and finite constant rate of information flow (1 unit per unit), we note that a transformation from one inertial frame to another must have unit determinant because it must satisfy the following mirror symmetry,
+tc| \( L = \begin{bmatrix} -1 & 0 \\ 0 & 1 \end{bmatrix} L \begin{bmatrix} -1 & 0 \\ 0 & 1 \end{bmatrix} \)
+This transformation has two eigen-vectors : \( \frac{1}{\sqrt{2}} \begin{bmatrix} \pm1 \\ 1 \end{bmatrix} \). The transformation must match sliding on the rotated curve : \( y = \frac{1}{x} \) : \( \begin{bmatrix} s \\ t \end{bmatrix} = \frac{1}{\sqrt{2}} \begin{bmatrix} 1 & 1 \\ 1 & -1 \end{bmatrix} \begin{bmatrix} x \\ \frac{1}{x} \end{bmatrix} \implies t^2 - s^2 = 2, \ \sqrt{2}t = x + \frac{1}{x}, \sqrt{2}s = x - \frac{1}{x} \)
+The final equation can be scaled down to pick unit hyperbolic contour : \( t^2 - s^2 = 1 \)
+This is a hyperbolic rotation. If we assume area as the definition of an angle, we can note that shifting a right triangle across \( y = \frac{1}{x} \) doesn't change it's area, and the area under the curve from \( 1 \) to \( x \) matches the angle-coverage from the mid-point of the hyperbola to the point \( x \) , \( \frac{1}{x} \) : \( \angle \ln x \implies \begin{bmatrix} x \\ \frac{1}{x} \end{bmatrix} \)
+Measurement via eigen-covectors gives us the space-time rotation matrix which preserves \( t^2 - s^2 \),
+tc| \( \begin{bmatrix} \cosh x & \sinh x \\ \sinh x & \cosh x \end{bmatrix}, \ \cosh x = \frac{e^x + e^{-x}}{2}, \ \sinh x = \frac{e^x + - e^{-x}}{2} \)
+The relationship between the curve \( y = \frac{1}{x} \) and the natural exponential & logarithmic functions is derived as follows,
+tc| \( e^x := \lim_{n \rightarrow \infty} \left(1 + \frac{1}{n} \right)^{xn} = \lim_{n \rightarrow \infty} \left( 1 + \frac{x}{n} \right)^n = \sum_{i=0}^{\infty} \frac{x^i}{i!} \implies \delta_x e^x = e^x \)
+tc| \( \ln e^x := x \implies \delta_x \ln x = \lim_{h \rightarrow 0} \frac{\ln(x + h) - \ln x}{h} = \lim_{h \rightarrow 0} \ln \left( 1 + \frac{h}{x} \right)^\frac{1}{h} = \frac{1}{x} \)
+The definition of \( e^{ix} \) as small orthogonal steps via multiplication by \( 1 + \frac{i}{n} \) also leads to the standard rotation \( \begin{bmatrix} \cos x & \sin x \\ -\sin x & \cos x \end{bmatrix} \), which preserves \( x^2 + y^2 \). This is represented in complex plane as the famous identity \( e^{ix} = \cos x + i \sin x \).
