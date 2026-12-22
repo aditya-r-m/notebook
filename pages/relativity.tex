@@ -5,7 +5,7 @@ This transformation has two eigen-vectors : \( \frac{1}{\sqrt{2}} \begin{bmatrix
 The final equation can be scaled down to pick unit hyperbolic contour : \( t^2 - s^2 = 1 \)
 This is a hyperbolic rotation. If we assume area as the definition of an angle, we can note that shifting a right triangle across \( y = \frac{1}{x} \) doesn't change it's area, and the area under the curve from \( 1 \) to \( x \) matches the angle-coverage from the mid-point of the hyperbola to the point \( x \) , \( \frac{1}{x} \) : \( \angle \ln x \implies \begin{bmatrix} x \\ \frac{1}{x} \end{bmatrix} \)
 Measurement via eigen-covectors gives us the space-time rotation matrix which preserves \( t^2 - s^2 \),
-tc| \( \begin{bmatrix} \cosh x & \sinh x \\ \sinh x & \cosh x \end{bmatrix}, \ \cosh x = \frac{e^x + e^{-x}}{2}, \ \sinh x = \frac{e^x + - e^{-x}}{2} \)
+tc| \( \begin{bmatrix} \cosh x & \sinh x \\ \sinh x & \cosh x \end{bmatrix}, \ \cosh x = \frac{e^x + e^{-x}}{2}, \ \sinh x = \frac{e^x - e^{-x}}{2} \)
 The relationship between the curve \( y = \frac{1}{x} \) and the natural exponential & logarithmic functions is derived as follows,
 tc| \( e^x := \lim_{n \rightarrow \infty} \left(1 + \frac{1}{n} \right)^{xn} = \lim_{n \rightarrow \infty} \left( 1 + \frac{x}{n} \right)^n = \sum_{i=0}^{\infty} \frac{x^i}{i!} \implies \delta_x e^x = e^x \)
 tc| \( \ln e^x := x \implies \delta_x \ln x = \lim_{h \rightarrow 0} \frac{\ln(x + h) - \ln x}{h} = \lim_{h \rightarrow 0} \ln \left( 1 + \frac{h}{x} \right)^\frac{1}{h} = \frac{1}{x} \)
